@@ -1,1 +1,0 @@
-My project uses 5 buttons. 4 of them are inputs for the pattern lock, and the last is the reset code button.
