@@ -11,7 +11,7 @@ The project uses the hardware I've listed below. Some items will have separate p
 * [4-pin RGB LED](https://github.com/NoahMacDonald1/387_NM_Final/wiki/4-Pin-RGB-LED)
 * [Passive Piezo Speaker](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Piezo-Buzzer)
 * [HC-SR04 Ultrasonic Distance Sensor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Ultrasonic-Distance-Sensor)
-* Water Level Sensor
+* [Water Level Sensor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Water-Sensor)
 * 2 220 Ohm Resistors, 2 1k Ohm Resistors, 1 2k Ohm Resistor, 1 330 Ohm Resistor
 * 6 AA Batteries
 * Battery holder
