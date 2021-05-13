@@ -9,7 +9,7 @@ The project uses the hardware I've listed below. Some items will have separate p
 * [A Servo Motor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
 * [SW-520D Tilt Switch](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Tilt-Switch)
 * [4-pin RGB LED](https://github.com/NoahMacDonald1/387_NM_Final/wiki/4-Pin-RGB-LED)
-* Passive piezo buzzer
+* [Passive Piezo Speaker](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Piezo-Buzzer)
 * HC-SR04 Ultrasonic Distance Sensor
 * Water Level Sensor
 * 2 220 Ohm Resistors, 2 1k Ohm Resistors, 1 2k Ohm Resistor, 1 330 Ohm Resistor
