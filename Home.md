@@ -5,7 +5,8 @@ This is my final project for ECE 387. I chose to build a prototype security box 
 ## Equipment
 The project uses the hardware I've listed below. Some items will have separate pages detailing what they do.
 * Arduino Uno r3
-* 5 push buttons
+* [5 Push Buttons](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
+* [A Servo Motor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
 * SW-520D tilt switch
 * 4-pin RGB LED
 * Passive piezo buzzer
