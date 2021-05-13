@@ -25,3 +25,11 @@ The project uses the hardware I've listed below. Some items will have separate p
 * Piezo speaker for feedback
 * RGB LED for feedback
 * Automated opening and closing, powered by a servo motor.
+
+## How to Use My Project
+1. Turn the box on.
+2. Press the button farthest to the right to enter your pattern.
+3. Input a pattern of 6 button presses. The box will open if you want to place anything in it.
+4. Place your hand in front of the ultrasonic distance sensor, around an inch away. You may have to wait a second, but the lid will close.
+5. When you want to retrieve your item, enter your pattern again.
+6. If you want to change your pattern again, repeat steps 2-4.
