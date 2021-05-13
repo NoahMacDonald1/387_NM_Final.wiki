@@ -2,6 +2,14 @@ Welcome to the 387_NM_Final wiki!
 # Project Overview
 This is my final project for ECE 387. I chose to build a prototype security box toy, using a number of different sensors to implement security measures. 
 
+## Wiring
+
+![The circuit diagram for this project](https://github.com/NoahMacDonald1/387_NM_Final/blob/main/images/whole_circuit.png)
+
+The picture above is all of the components used by my box, placed on one breadboard in a circuit diagram. The other pages of this wiki focus on specific components and have much less cluttered pictures. I will also have videos of each component in action on those pages, rather than an overview. The video below is an overview.
+
+PLACE VIDEO HERE
+
 ## Equipment
 The project uses the hardware I've listed below. Some items will have separate pages detailing what they do.
 * [Arduino Uno R3 (Official store link, not a wiki page!)](https://store.arduino.cc/usa/arduino-uno-rev3)
@@ -25,12 +33,6 @@ The project uses the hardware I've listed below. Some items will have separate p
 * Piezo speaker for feedback
 * RGB LED for feedback
 * Automated opening and closing, powered by a servo motor.
-
-## Wiring
-
-![The circuit diagram for this project](https://github.com/NoahMacDonald1/387_NM_Final/blob/main/images/whole_circuit.png)
-
-The picture above is all of the components used by my box, placed on one breadboard in a circuit diagram. The other pages of this wiki focus on specific components and have much less cluttered pictures.
 
 ## How to Use My Project
 1. Turn the box on.
