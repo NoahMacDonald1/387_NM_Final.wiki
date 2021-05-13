@@ -8,3 +8,8 @@ An ultrasonic distance sensor uses pulses of ultrasonic sound waves to detect wh
 
 ## Image/Wiring
 ![An ultrasonic distance sensor](https://github.com/NoahMacDonald1/387_NM_Final/blob/main/images/just_the_ultra.png)
+
+The sensor has 2 pins on it, a trigger pin, and an echo pin. The trigger pin tells the sensor to send pulses, and the echo pin returns a signal when a pulse echoes back into the sensor. This means the trigger pin is an output, and the echo is an input on the Arduino.
+
+Trigger pin: Analog pin A0 (doesn't need to be analog)
+Echo pin: Digital pin 10
