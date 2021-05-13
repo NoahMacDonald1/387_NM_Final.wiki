@@ -6,8 +6,6 @@ The servo is a non-continuous microservo, connected to digital pin 12. To make i
 
 ![A servo motor wired to an Arduino](https://github.com/NoahMacDonald1/387_NM_Final/blob/main/images/just_the_servo.png)
 
-The servo motor isn't anything special. It controls the lid of the box, opening it when the correct pass code is input.
-
 ## The Buttons
 As I mentioned above, 4 of my buttons are used in my box's main feature, a pattern lock. In my code, each of the buttons is matched with a value, 1-4. These values are stored in an array in the order they're entered. After 6 numbers have been entered, the code compares the input code with the stored correct code. If the pattern is correct, the box opens. If incorrect, the box will not open, and will reset to allow another attempt.
 
