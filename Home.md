@@ -8,7 +8,7 @@ The project uses the hardware I've listed below. Some items will have separate p
 * [5 Push Buttons](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
 * [A Servo Motor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
 * [SW-520D Tilt Switch](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Tilt-Switch)
-* 4-pin RGB LED
+* [https://github.com/NoahMacDonald1/387_NM_Final/wiki/4-Pin-RGB-LED](4-pin RGB LED)
 * Passive piezo buzzer
 * HC-SR04 Ultrasonic Distance Sensor
 * Water Level Sensor
