@@ -8,7 +8,7 @@ This is my final project for ECE 387. I chose to build a prototype security box 
 
 The picture above is all of the components used by my box, placed on one breadboard in a circuit diagram. The other pages of this wiki focus on specific components and have much less cluttered pictures. I will also have videos of each component in action on those pages, rather than an overview. The video below is an overview.
 
-PLACE VIDEO HERE
+[Video can be found here](https://youtu.be/dqNmTFeRTGI)
 
 ## Equipment
 The project uses the hardware I've listed below. Some items will have separate pages detailing what they do.
