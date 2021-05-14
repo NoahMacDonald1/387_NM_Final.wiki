@@ -6,7 +6,9 @@ This is my final project for ECE 387. I chose to build a prototype security box 
 
 ![The circuit diagram for this project](https://github.com/NoahMacDonald1/387_NM_Final/blob/main/images/whole_circuit.png)
 
-The picture above is all of the components used by my box, placed on one breadboard in a circuit diagram. The other pages of this wiki focus on specific components and have much less cluttered pictures. I will also have videos of each component in action on those pages, rather than an overview. The video below is an overview.
+The picture above is all of the components used by my box, placed on one breadboard in a circuit diagram. The other pages of this wiki focus on specific components and have much less cluttered pictures. In this diagram and the simple diagram for the water sensor, I use an IR receiver in it's place. This is because TinkerCAD doesn't have a water sensor in it's circuit building app. The pinout did not change due to this. 
+
+I will also have videos of each component in action on their pages, rather than an overview. The video below is an overview.
 
 [Video can be found here](https://youtu.be/dqNmTFeRTGI)
 
