@@ -1,5 +1,7 @@
 Another feature I've implemented is the use of an ultrasonic distance sensor. When the password is input correctly, and the box opens, the box will wait until you place your hand in front of this sensor to close the box. 
 
+[Video of what the sensor does in my project.](https://youtu.be/z6p68x9Ff9Y)
+
 ## How does an Ultrasonic Sensor Work?
 
 These sensors are really cool, so if you don't know how they work, here's a quick description.
