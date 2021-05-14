@@ -14,4 +14,4 @@ As I mentioned above, 4 of my buttons are used in my box's main feature, a patte
 In the picture above, the left 4 buttons are the pattern lock buttons, while the one on the right is the reset button. All pins shown are accurate, meaning the pattern buttons are on pins 7-4, and the reset button is on pin 3.
 
 ## Resetting the Password
-I built in the ability to change the password, and it is toggled by pressing the rightmost button on the breadboard. I'll cover it better in the "How To" page.
+I built in the ability to change the password, and it is toggled by pressing the rightmost button on the breadboard. How to use the feature is covered in the "How To Use This Project" section of the wiki home page.
