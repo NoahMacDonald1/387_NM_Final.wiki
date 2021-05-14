@@ -13,8 +13,8 @@ The picture above is all of the components used by my box, placed on one breadbo
 ## Equipment
 The project uses the hardware I've listed below. Some items will have separate pages detailing what they do.
 * [Arduino Uno R3 (Official store link, not a wiki page!)](https://store.arduino.cc/usa/arduino-uno-rev3)
-* [5 Push Buttons](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
-* [A Servo Motor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Buttons-&-Servo)
+* [5 Push Buttons](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Pattern-Lock-and-it's-Components)
+* [A Servo Motor](https://github.com/NoahMacDonald1/387_NM_Final/wiki/The-Pattern-Lock-and-it's-Components)
 * [SW-520D Tilt Switch](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Tilt-Switch)
 * [4-pin RGB LED](https://github.com/NoahMacDonald1/387_NM_Final/wiki/4-Pin-RGB-LED)
 * [Passive Piezo Speaker](https://github.com/NoahMacDonald1/387_NM_Final/wiki/Piezo-Buzzer)
