@@ -1,5 +1,7 @@
 My project uses 5 buttons, and one Servo motor. 4 of them are inputs for the pattern lock, and the last is the reset code button. All 5 buttons are in input pullup mode in my code, meaning they read as logic high until they are pressed. 
 
+[Video can be found here](https://youtu.be/cQ44-mokj3c)
+
 ### The Servo
 The servo is a non-continuous microservo, connected to digital pin 12. To make it push and pull the lid of the box, I've tied a paperclip through a hole on the rotating head of the servo, and taped it onto my lid. The rotation of the servo opens and closes the lid.
 
